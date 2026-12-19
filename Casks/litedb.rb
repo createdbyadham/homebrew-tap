@@ -1,8 +1,8 @@
 cask "litedb" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.12.0"
-  sha256 arm: "688445b2b67286a1e1c520dd68b4381f1abc6e00f5d123535809d6a0987d319a", intel: "88c48d82e4a9f02b329c048818e9dd6a5f206cdac37ac4bdea2156dad8a956b7"
+  version "2.13.0"
+  sha256 arm: "0f1d2f4b0154b22eeeba09deb4a16a152d4b0fb9c45677c474f9e37e84fecba0", intel: "bd1800ba3e16f6a0c47e8b6410774c730a5051e01ac4025f143afca8bb0f1b52"
 
   url "https://github.com/createdbyadham/LiteDB/releases/download/v#{version}/LiteDB_#{version}_#{arch}.dmg"
   name "LiteDB"
