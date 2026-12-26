@@ -1,12 +1,12 @@
 cask "litedb" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.15.1"
-  sha256 arm: "ff9cc34f4c4e6770069a30d3b6ff87c133d9afc6e353e5d52701d621f54f573e", intel: "d177f7e16a4555bbd77c827e3743d50e4534817ea42000a8fb9bce15d317a08c"
+  version "2.16.0"
+  sha256 arm: "42192daa32e8ded7549ca20d194e26071974046ec30d94fbd6b6ea8075088cf0", intel: "df22b2b7098fad6b444fad171b40f18f28b0d99894d40609b1bfecaeb3cc8df3"
 
   url "https://github.com/createdbyadham/LiteDB/releases/download/v#{version}/LiteDB_#{version}_#{arch}.dmg"
   name "LiteDB"
-  desc "SQLite, PostgreSQL and MySQL client where AI agents' writes wait for approval"
+  desc "SQL database client where AI agents' writes wait for approval"
   homepage "https://github.com/createdbyadham/LiteDB"
 
   livecheck do
